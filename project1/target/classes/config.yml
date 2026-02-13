@@ -1,0 +1,17 @@
+﻿points:
+  initial: 1
+  central-bank-create-cost: 1
+  currency-create-cost: 1
+  points-per-bank-plot: 1
+  growth-interval-seconds: 3600
+currency:
+  min-name-length: 2
+  max-name-length: 16
+  max-amount-per-command: 1000000
+  item-material: AMETHYST_SHARD
+  item-custom-model-start: 1000
+  item-strict-material: true
+storage:
+  auto-save-seconds: 300
+messages:
+  prefix: "[主权货币] "

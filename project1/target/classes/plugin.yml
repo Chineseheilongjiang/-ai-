@@ -1,0 +1,33 @@
+﻿name: SovereignCurrency
+main: com.example.sovereigncurrency.SovereignCurrencyPlugin
+version: 1.0.0
+api-version: '1.21'
+depend: [Towny]
+commands:
+  centralbank:
+    description: 中央银行指令
+    usage: /centralbank <create|points|info>
+    aliases: [央行, 中央银行, cb]
+  currency:
+    description: 货币指令
+    usage: /currency <create|bind|mint|burn|issue|deposit|order|price|gui|claim|redeem|withdraw|control|replace|swap>
+    aliases: [货币, 币]
+  pay:
+    description: 使用货币转账
+    usage: /pay <货币> <玩家> <数量>
+    aliases: [转账, 支付]
+  money:
+    description: 查看余额
+    usage: /money
+    aliases: [余额, 钱]
+  scadmin:
+    description: 管理员调试指令
+    usage: /scadmin help
+    permission: sovereigncurrency.admin
+  scgui:
+    description: 打开指定货币详情
+    usage: /scgui <货币名>
+permissions:
+  sovereigncurrency.admin:
+    description: 管理员权限
+    default: op
